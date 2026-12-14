@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="个人作品集网站 · 二次元风格 · 展示编程项目、视频与更多作品" />
+  <title>我的作品集 · My Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- 顶部导航 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top">
+        <span class="logo-mark">✦</span>
+        <span class="logo-text" data-i18n="brand">我的小站</span>
+      </a>
+      <nav class="nav">
+        <a href="#about" data-i18n="nav.about">关于我</a>
+        <a href="#works" data-i18n="nav.works">作品集</a>
+        <a href="#contact" data-i18n="nav.contact">联系</a>
+      </nav>
+      <div class="lang-switch" id="langSwitch" role="button" tabindex="0" aria-label="切换语言">
+        <button type="button" class="lang-btn active" data-lang="zh">中</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero 区 -->
+    <section class="hero">
+      <div class="hero-decor" aria-hidden="true">
+        <span class="spark s1">✦</span>
+        <span class="spark s2">✧</span>
+        <span class="spark s3">★</span>
+        <span class="spark s4">✿</span>
+        <span class="spark s5">❀</span>
+      </div>
+      <div class="container hero-inner">
+        <div class="avatar" aria-hidden="true">
+          <img src="assets/avatar.jpg" alt="头像" />
+        </div>
+        <p class="hero-hello" data-i18n="hero.hello">你好呀，这里是</p>
+        <h1 class="hero-name" data-i18n="hero.name">愉你想芙了</h1>
+        <p class="hero-role" data-i18n="hero.role">开发者 / 创作者 · 用代码和影像记录世界</p>
+        <p class="hero-desc" data-i18n="hero.desc">欢迎来到我的个人小站，这里存放着我的作品与热爱 ✨</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works"><span data-i18n="hero.viewWorks">看看作品</span> ↓</a>
+          <a class="btn btn-ghost" href="#contact" data-i18n="hero.contactMe">联系我</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title"><span class="title-deco">✧</span><span data-i18n="about.title">关于我</span></h2>
+        <div class="about-card">
+          <p data-i18n="about.p1">一个喜欢折腾代码、偶尔剪剪视频的人。相信好的作品既要有用，也要有趣。</p>
+          <p data-i18n="about.p2">这里会持续更新我的项目、影像和一些奇奇怪怪的尝试。希望你喜欢 💫</p>
+          <ul class="skill-tags">
+            <li>JavaScript</li>
+            <li>Python</li>
+            <li>HTML/CSS</li>
+            <li data-i18n="about.tagEdit">视频剪辑</li>
+            <li data-i18n="about.tagDesign">创意设计</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 作品集 -->
+    <section id="works" class="section">
+      <div class="container">
+        <h2 class="section-title"><span class="title-deco">✧</span><span data-i18n="works.title">作品集</span></h2>
+        <div class="filter-bar" id="filterBar">
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="works.all">全部</button>
+          <button type="button" class="filter-btn" data-filter="code" data-i18n="works.code">编程 / 项目</button>
+          <button type="button" class="filter-btn" data-filter="video" data-i18n="works.video">视频 / 多媒体</button>
+          <button type="button" class="filter-btn" data-filter="other" data-i18n="works.other">其他</button>
+        </div>
+        <div class="works-grid" id="worksGrid"><!-- 由 JS 渲染 --></div>
+      </div>
+    </section>
+
+    <!-- 联系 -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title"><span class="title-deco">✧</span><span data-i18n="contact.title">联系我</span></h2>
+        <div class="contact-card">
+          <p data-i18n="contact.text">有合作、交流或只是想打个招呼？欢迎通过下面的方式找到我 👇</p>
+          <div class="contact-links">
+            <a class="contact-item" href="mailto:your@email.com">
+              <span class="contact-icon">✉️</span>
+              <span class="contact-label">Email</span>
+              <span class="contact-value">your@email.com</span>
+            </a>
+            <a class="contact-item" href="https://github.com/yourname" target="_blank" rel="noopener">
+              <span class="contact-icon">🐙</span>
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">yourname</span>
+            </a>
+            <a class="contact-item" href="https://space.bilibili.com/" target="_blank" rel="noopener">
+              <span class="contact-icon">📺</span>
+              <span class="contact-label">Bilibili</span>
+              <span class="contact-value" data-i18n="contact.bili">我的频道</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer.copyright">© 2025 我的小站 · 用心记录每一个作品</p>
+      <p class="footer-sub" data-i18n="footer.made">Made with 💖 &amp; ☕</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
