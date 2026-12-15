@@ -17,7 +17,7 @@
       </a>
       <nav class="nav">
         <a href="#about" data-i18n="nav.about">关于我</a>
-        <a href="#works" data-i18n="nav.works">作品集</a>
+        <a href="#code" data-i18n="nav.works">作品集</a>
         <a href="#contact" data-i18n="nav.contact">联系</a>
       </nav>
       <div class="lang-switch" id="langSwitch" role="button" tabindex="0" aria-label="切换语言">
@@ -46,7 +46,7 @@
         <p class="hero-role" data-i18n="hero.role">开发者 / 创作者 · 用代码和影像记录世界</p>
         <p class="hero-desc" data-i18n="hero.desc">欢迎来到我的个人小站，这里存放着我的作品与热爱 ✨</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#works"><span data-i18n="hero.viewWorks">看看作品</span> ↓</a>
+          <a class="btn btn-primary" href="#code"><span data-i18n="hero.viewWorks">看看作品</span> ↓</a>
           <a class="btn btn-ghost" href="#contact" data-i18n="hero.contactMe">联系我</a>
         </div>
       </div>
@@ -70,17 +70,35 @@
       </div>
     </section>
 
-    <!-- 作品集 -->
+    <!-- 代码 -->
+    <section id="code" class="section">
+      <div class="container">
+        <h2 class="section-title"><span class="title-deco">💻</span><span data-i18n="sec.code">代码</span></h2>
+        <div class="works-grid" data-section="code"><!-- 由 JS 渲染 --></div>
+      </div>
+    </section>
+
+    <!-- 荣誉 -->
+    <section id="honor" class="section">
+      <div class="container">
+        <h2 class="section-title"><span class="title-deco">🏆</span><span data-i18n="sec.honor">荣誉</span></h2>
+        <div class="works-grid" data-section="honor"><!-- 由 JS 渲染 --></div>
+      </div>
+    </section>
+
+    <!-- 作品 -->
     <section id="works" class="section">
       <div class="container">
-        <h2 class="section-title"><span class="title-deco">✧</span><span data-i18n="works.title">作品集</span></h2>
-        <div class="filter-bar" id="filterBar">
-          <button type="button" class="filter-btn active" data-filter="all" data-i18n="works.all">全部</button>
-          <button type="button" class="filter-btn" data-filter="code" data-i18n="works.code">编程 / 项目</button>
-          <button type="button" class="filter-btn" data-filter="video" data-i18n="works.video">视频 / 多媒体</button>
-          <button type="button" class="filter-btn" data-filter="other" data-i18n="works.other">其他</button>
-        </div>
-        <div class="works-grid" id="worksGrid"><!-- 由 JS 渲染 --></div>
+        <h2 class="section-title"><span class="title-deco">🎨</span><span data-i18n="sec.works">作品</span></h2>
+        <div class="works-grid" data-section="works"><!-- 由 JS 渲染 --></div>
+      </div>
+    </section>
+
+    <!-- 实验过程记录 -->
+    <section id="experiment" class="section">
+      <div class="container">
+        <h2 class="section-title"><span class="title-deco">🔬</span><span data-i18n="sec.experiment">实验过程记录</span></h2>
+        <div class="works-grid" data-section="experiment"><!-- 由 JS 渲染 --></div>
       </div>
     </section>
 
