@@ -1,19 +1,21 @@
 /* ============ 二次元风格个人作品集 · 样式 ============ */
 
 :root {
-  --pink: #ff6eb4;
-  --purple: #a855f7;
-  --blue: #60a5fa;
-  --pink-soft: #ffe1ef;
-  --purple-soft: #f0e6ff;
-  --blue-soft: #e3f0ff;
-  --text: #3b3345;
-  --text-muted: #7a7086;
-  --card-bg: rgba(255, 255, 255, 0.82);
-  --card-border: rgba(255, 255, 255, 0.9);
-  --shadow: 0 12px 32px rgba(168, 85, 247, 0.14);
-  --shadow-hover: 0 18px 44px rgba(255, 110, 180, 0.22);
-  --gradient: linear-gradient(120deg, #ff6eb4 0%, #a855f7 50%, #60a5fa 100%);
+  /* 芙宁娜主题：水蓝 × 藏青 × 冰白 × 金色 */
+  --pink: #3c74a6;        /* 主蓝（芙宁娜代表色） */
+  --purple: #1e3a5f;      /* 藏青 / 深海军蓝 */
+  --blue: #5ba8e0;        /* 湖蓝 */
+  --gold: #c9a227;        /* 神之眼金 */
+  --pink-soft: #e3eff8;   /* 冰白蓝 */
+  --purple-soft: #d6e8f6; /* 浅蓝 */
+  --blue-soft: #eaf4fc;   /* 更浅蓝 */
+  --text: #26364a;
+  --text-muted: #6b7c8f;
+  --card-bg: rgba(255, 255, 255, 0.85);
+  --card-border: rgba(255, 255, 255, 0.92);
+  --shadow: 0 12px 32px rgba(60, 116, 166, 0.16);
+  --shadow-hover: 0 18px 44px rgba(60, 116, 166, 0.26);
+  --gradient: linear-gradient(120deg, #5ba8e0 0%, #3c74a6 45%, #c9a227 100%);
   --radius: 20px;
 }
 
@@ -28,7 +30,7 @@ body {
     radial-gradient(1200px 600px at 12% -6%, var(--pink-soft), transparent 60%),
     radial-gradient(1000px 520px at 100% 0%, var(--purple-soft), transparent 55%),
     radial-gradient(900px 500px at 50% 110%, var(--blue-soft), transparent 60%),
-    #fdf7fb;
+    #f4f9fd;
   line-height: 1.7;
   overflow-x: hidden;
 }
